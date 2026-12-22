@@ -5,7 +5,7 @@ Implementação do sistema de gestão de frotas em python - TP2 de POO / 2026
 - Arissa Saraiva
 - Fabiana Chicanha
 - Hérman Ernesto
-- Isaac Tchicolomuenho
+- Isaac Chicolomuenho
 - Steven Orlando
 - Vanessa Pedro
 
